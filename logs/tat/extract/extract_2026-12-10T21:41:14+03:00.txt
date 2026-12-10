@@ -1,0 +1,5 @@
+[2026-12-10 18:41:14,983] INFO: Trying to get data
+[2026-12-10 18:41:14,983] INFO: Trying to get http://www.tatarmeteo.ru/ru/monitoring-okruzhayushhej-sredyi/monitoring-zagryazneniya-atmosfernogo-vozduxa-kazani.html
+[2026-12-10 18:41:21,456] INFO: Data retrieved. Extracting placemarks
+[2026-12-10 18:41:21,457] INFO: Detected 21 placemarks
+[2026-12-10 18:41:21,457] INFO: Data saved to data/tat/raw/2026-12-10T21:41:14+03:00.json
