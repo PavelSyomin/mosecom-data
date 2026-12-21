@@ -1,0 +1,5 @@
+[2026-12-21 02:30:59,299] INFO: Getting station ids
+[2026-12-21 02:33:13,297] CRITICAL: Cannot get data about stations
+[2026-12-21 02:33:13,297] CRITICAL: [Errno 110] Connection timed out
+[2026-12-21 02:33:13,297] INFO: Extracted data for 2026-12-21T05:30:59+03:00
+[2026-12-21 02:33:13,297] INFO: 0 stations were processed successfuly 0 with errors
