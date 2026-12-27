@@ -1,0 +1,112 @@
+[2026-12-27 04:42:42,588] ERROR: Cannot extract points
+[2026-12-27 04:42:42,589] INFO: Loaded previous version of points from data/msk/raw/points.json
+[2026-12-27 04:43:14,000] INFO: Extracted data for akademika-anoxina stations
+[2026-12-27 04:43:14,000] ERROR: Incorrect data for akademika-anoxina stations Error info: Cannot open url https://mosecom.mos.ru/akademika-anoxina: <urlopen error timed out>
+[2026-12-27 04:43:16,957] INFO: Extracted data for bazovskaya stations
+[2026-12-27 04:43:16,958] INFO: Data for bazovskaya stations saved to data/msk/raw/stations/bazovskaya/bazovskaya_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:43:47,818] INFO: Extracted data for birulevo stations
+[2026-12-27 04:43:47,818] ERROR: Incorrect data for birulevo stations Error info: Cannot open url https://mosecom.mos.ru/birulevo: <urlopen error timed out>
+[2026-12-27 04:43:48,845] INFO: Extracted data for brateevo stations
+[2026-12-27 04:43:48,845] ERROR: Incorrect data for brateevo stations Error info: Cannot open url https://mosecom.mos.ru/brateevo: HTTP Error 404: Not Found
+[2026-12-27 04:44:19,663] INFO: Extracted data for butlerova stations
+[2026-12-27 04:44:19,663] ERROR: Incorrect data for butlerova stations Error info: Cannot open url https://mosecom.mos.ru/butlerova: <urlopen error timed out>
+[2026-12-27 04:44:21,668] INFO: Extracted data for veshnyaki stations
+[2026-12-27 04:44:21,671] INFO: Data for veshnyaki stations saved to data/msk/raw/stations/veshnyaki/veshnyaki_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:44:52,457] INFO: Extracted data for glebovskaya stations
+[2026-12-27 04:44:52,457] ERROR: Incorrect data for glebovskaya stations Error info: Cannot open url https://mosecom.mos.ru/glebovskaya: <urlopen error timed out>
+[2026-12-27 04:44:54,702] INFO: Extracted data for gurevskij-proezd stations
+[2026-12-27 04:44:54,703] INFO: Data for gurevskij-proezd stations saved to data/msk/raw/stations/gurevskij-proezd/gurevskij-proezd_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:45:25,314] INFO: Extracted data for guryanova stations
+[2026-12-27 04:45:25,314] ERROR: Incorrect data for guryanova stations Error info: Cannot open url https://mosecom.mos.ru/guryanova: <urlopen error timed out>
+[2026-12-27 04:45:27,574] INFO: Extracted data for dolgoprudnaya stations
+[2026-12-27 04:45:27,576] INFO: Data for dolgoprudnaya stations saved to data/msk/raw/stations/dolgoprudnaya/dolgoprudnaya_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:45:58,874] INFO: Extracted data for zelenograd-11 stations
+[2026-12-27 04:45:58,874] ERROR: Incorrect data for zelenograd-11 stations Error info: Cannot open url https://mosecom.mos.ru/zelenograd-11: <urlopen error timed out>
+[2026-12-27 04:46:01,009] INFO: Extracted data for zelenograd-16 stations
+[2026-12-27 04:46:01,010] INFO: Data for zelenograd-16 stations saved to data/msk/raw/stations/zelenograd-16/zelenograd-16_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:46:31,632] INFO: Extracted data for zelenograd-6 stations
+[2026-12-27 04:46:31,632] ERROR: Incorrect data for zelenograd-6 stations Error info: Cannot open url https://mosecom.mos.ru/zelenograd-6: <urlopen error timed out>
+[2026-12-27 04:46:33,785] INFO: Extracted data for kazakova stations
+[2026-12-27 04:46:33,786] INFO: Data for kazakova stations saved to data/msk/raw/stations/kazakova/kazakova_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:47:04,389] INFO: Extracted data for kapotnya stations
+[2026-12-27 04:47:04,389] ERROR: Incorrect data for kapotnya stations Error info: Cannot open url https://mosecom.mos.ru/kapotnya: <urlopen error timed out>
+[2026-12-27 04:47:06,651] INFO: Extracted data for kozhuxovo stations
+[2026-12-27 04:47:06,654] INFO: Data for kozhuxovo stations saved to data/msk/raw/stations/kozhuxovo/kozhuxovo_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:47:37,474] INFO: Extracted data for kozhuxovskij-proezd stations
+[2026-12-27 04:47:37,474] ERROR: Incorrect data for kozhuxovskij-proezd stations Error info: Cannot open url https://mosecom.mos.ru/kozhuxovskij-proezd: <urlopen error timed out>
+[2026-12-27 04:47:39,561] INFO: Extracted data for koptevskij stations
+[2026-12-27 04:47:39,562] INFO: Data for koptevskij stations saved to data/msk/raw/stations/koptevskij/koptevskij_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:48:10,369] INFO: Extracted data for kuznecovo stations
+[2026-12-27 04:48:10,369] ERROR: Incorrect data for kuznecovo stations Error info: Cannot open url https://mosecom.mos.ru/kuznecovo: <urlopen error timed out>
+[2026-12-27 04:48:12,554] INFO: Extracted data for losinyj-ostrov stations
+[2026-12-27 04:48:12,555] INFO: Data for losinyj-ostrov stations saved to data/msk/raw/stations/losinyj-ostrov/losinyj-ostrov_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:48:43,557] INFO: Extracted data for lyublino stations
+[2026-12-27 04:48:43,557] ERROR: Incorrect data for lyublino stations Error info: Cannot open url https://mosecom.mos.ru/lyublino: <urlopen error timed out>
+[2026-12-27 04:48:45,509] INFO: Extracted data for ochakovskaya stations
+[2026-12-27 04:48:45,510] INFO: Data for ochakovskaya stations saved to data/msk/raw/stations/ochakovskaya/ochakovskaya_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:49:16,361] INFO: Extracted data for m2-zhulebino stations
+[2026-12-27 04:49:16,361] ERROR: Incorrect data for m2-zhulebino stations Error info: Cannot open url https://mosecom.mos.ru/m2-zhulebino: <urlopen error timed out>
+[2026-12-27 04:49:18,434] INFO: Extracted data for madi stations
+[2026-12-27 04:49:18,435] INFO: Data for madi stations saved to data/msk/raw/stations/madi/madi_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:49:49,612] INFO: Extracted data for marino stations
+[2026-12-27 04:49:49,612] ERROR: Incorrect data for marino stations Error info: Cannot open url https://mosecom.mos.ru/marino: <urlopen error timed out>
+[2026-12-27 04:49:51,731] INFO: Extracted data for mgu stations
+[2026-12-27 04:49:51,733] INFO: Data for mgu stations saved to data/msk/raw/stations/mgu/mgu_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:50:22,350] INFO: Extracted data for melitopolskaya stations
+[2026-12-27 04:50:22,351] ERROR: Incorrect data for melitopolskaya stations Error info: Cannot open url https://mosecom.mos.ru/melitopolskaya: <urlopen error timed out>
+[2026-12-27 04:50:25,612] INFO: Extracted data for narodnogo-opolcheniya stations
+[2026-12-27 04:50:25,613] INFO: Data for narodnogo-opolcheniya stations saved to data/msk/raw/stations/narodnogo-opolcheniya/narodnogo-opolcheniya_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:50:56,241] INFO: Extracted data for nizhnyaya-maslovka stations
+[2026-12-27 04:50:56,241] ERROR: Incorrect data for nizhnyaya-maslovka stations Error info: Cannot open url https://mosecom.mos.ru/nizhnyaya-maslovka: <urlopen error timed out>
+[2026-12-27 04:50:58,382] INFO: Extracted data for novokosino stations
+[2026-12-27 04:50:58,383] INFO: Data for novokosino stations saved to data/msk/raw/stations/novokosino/novokosino_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:51:29,175] INFO: Extracted data for ostankino-0 stations
+[2026-12-27 04:51:29,175] ERROR: Incorrect data for ostankino-0 stations Error info: Cannot open url https://mosecom.mos.ru/ostankino-0: <urlopen error timed out>
+[2026-12-27 04:51:30,371] INFO: Extracted data for ochakovskoe-2 stations
+[2026-12-27 04:51:30,371] ERROR: Incorrect data for ochakovskoe-2 stations Error info: Cannot open url https://mosecom.mos.ru/ochakovskoe-2: HTTP Error 404: Not Found
+[2026-12-27 04:52:01,039] INFO: Extracted data for ploshhad-gagarina stations
+[2026-12-27 04:52:01,039] ERROR: Incorrect data for ploshhad-gagarina stations Error info: Cannot open url https://mosecom.mos.ru/ploshhad-gagarina: <urlopen error timed out>
+[2026-12-27 04:52:03,067] INFO: Extracted data for polyarnaya stations
+[2026-12-27 04:52:03,068] INFO: Data for polyarnaya stations saved to data/msk/raw/stations/polyarnaya/polyarnaya_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:52:33,881] INFO: Extracted data for proletarskij-prospekt stations
+[2026-12-27 04:52:33,881] ERROR: Incorrect data for proletarskij-prospekt stations Error info: Cannot open url https://mosecom.mos.ru/proletarskij-prospekt: <urlopen error timed out>
+[2026-12-27 04:52:36,081] INFO: Extracted data for rogovo stations
+[2026-12-27 04:52:36,083] INFO: Data for rogovo stations saved to data/msk/raw/stations/rogovo/rogovo_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:53:07,239] INFO: Extracted data for salarevo stations
+[2026-12-27 04:53:07,239] ERROR: Incorrect data for salarevo stations Error info: Cannot open url https://mosecom.mos.ru/salarevo: <urlopen error timed out>
+[2026-12-27 04:53:08,994] ERROR: Cannot extract data for svetlyj-proezd stations
+[2026-12-27 04:53:40,193] INFO: Extracted data for semenkovo stations
+[2026-12-27 04:53:40,193] ERROR: Incorrect data for semenkovo stations Error info: Cannot open url https://mosecom.mos.ru/semenkovo: <urlopen error timed out>
+[2026-12-27 04:53:42,175] INFO: Extracted data for spiridonovka stations
+[2026-12-27 04:53:42,177] INFO: Data for spiridonovka stations saved to data/msk/raw/stations/spiridonovka/spiridonovka_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:54:13,323] INFO: Extracted data for suxarevskaya-ploshhad stations
+[2026-12-27 04:54:13,323] ERROR: Incorrect data for suxarevskaya-ploshhad stations Error info: Cannot open url https://mosecom.mos.ru/suxarevskaya-ploshhad: <urlopen error timed out>
+[2026-12-27 04:54:15,723] INFO: Extracted data for texnopolis stations
+[2026-12-27 04:54:15,725] INFO: Data for texnopolis stations saved to data/msk/raw/stations/texnopolis/texnopolis_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:54:46,339] INFO: Extracted data for tolbuxina stations
+[2026-12-27 04:54:46,339] ERROR: Incorrect data for tolbuxina stations Error info: Cannot open url https://mosecom.mos.ru/tolbuxina: <urlopen error timed out>
+[2026-12-27 04:54:48,207] INFO: Extracted data for troitsk stations
+[2026-12-27 04:54:48,208] INFO: Data for troitsk stations saved to data/msk/raw/stations/troitsk/troitsk_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:55:19,024] INFO: Extracted data for turistskaya stations
+[2026-12-27 04:55:19,024] ERROR: Incorrect data for turistskaya stations Error info: Cannot open url https://mosecom.mos.ru/turistskaya: <urlopen error timed out>
+[2026-12-27 04:55:21,451] INFO: Extracted data for xamovniki stations
+[2026-12-27 04:55:21,453] INFO: Data for xamovniki stations saved to data/msk/raw/stations/xamovniki/xamovniki_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:55:52,272] INFO: Extracted data for chayanova stations
+[2026-12-27 04:55:52,272] ERROR: Incorrect data for chayanova stations Error info: Cannot open url https://mosecom.mos.ru/chayanova: <urlopen error timed out>
+[2026-12-27 04:55:54,471] INFO: Extracted data for shabolovka stations
+[2026-12-27 04:55:54,473] INFO: Data for shabolovka stations saved to data/msk/raw/stations/shabolovka/shabolovka_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:56:25,291] INFO: Extracted data for shherbinka stations
+[2026-12-27 04:56:25,291] ERROR: Incorrect data for shherbinka stations Error info: Cannot open url https://mosecom.mos.ru/shherbinka: <urlopen error timed out>
+[2026-12-27 04:56:26,496] INFO: Extracted data for yuzhnoe-chertanovo stations
+[2026-12-27 04:56:26,496] ERROR: Incorrect data for yuzhnoe-chertanovo stations Error info: Cannot open url https://mosecom.mos.ru/yuzhnoe-chertanovo: HTTP Error 404: Not Found
+[2026-12-27 04:56:57,283] INFO: Extracted data for mkad105 special stations
+[2026-12-27 04:56:57,283] ERROR: Incorrect data for mkad105 special stations Error info: Cannot open url https://mosecom.mos.ru/mkad105: <urlopen error timed out>
+[2026-12-27 04:56:59,319] INFO: Extracted data for mkad-52-km-zapad special stations
+[2026-12-27 04:56:59,320] INFO: Data for mkad-52-km-zapad special stations saved to data/msk/raw/special_stations/mkad-52-km-zapad/mkad-52-km-zapad_2026-12-27T07:42:39+03:00.json
+[2026-12-27 04:57:29,949] INFO: Extracted data for spartakovskaya-ploshhad special stations
+[2026-12-27 04:57:29,949] ERROR: Incorrect data for spartakovskaya-ploshhad special stations Error info: Cannot open url https://mosecom.mos.ru/spartakovskaya-ploshhad: <urlopen error timed out>
+[2026-12-27 04:57:30,953] INFO: Extracted data for troizk-2 special stations
+[2026-12-27 04:57:30,953] ERROR: Incorrect data for troizk-2 special stations Error info: Cannot open url https://mosecom.mos.ru/troizk-2: HTTP Error 404: Not Found
+[2026-12-27 04:59:31,558] ERROR: Cannot extract data for vostok profilers
+[2026-12-27 04:59:33,745] ERROR: Cannot extract data for ostankino profilers
+[2026-12-27 04:59:33,745] INFO: Extracted data: {'stations': 49, 'special_stations': 4}
